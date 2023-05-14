@@ -12,5 +12,7 @@
     2. Arducam ov7251 <https://www.arducam.com/product/arducam-ov7251-mipi-0-31mp-monochrome-global-shutter-camera-module-raspberry-pi/>
 11. Companion Computer
     1. Raspberry PI 4 OKDO Pro Starter Kit
+12. GPS module
+    1. SIM7600G-H 4G HAT (b)
 
 * Recommended VR HeadSet: Skyzone cobra x v2
