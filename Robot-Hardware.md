@@ -7,9 +7,10 @@
 7. RX Frequency 915МHz: ELRS.
 8. Propellers: HQprop. 7X3.5X3.
 9. Power supply: CNHL 2200mAh.
-10. Recommended VR HeadSet: Skyzone cobra x v2
-11. VIO Camera
+10. VIO Camera
     1. Should be global shutter.
     2. Arducam ov7251 <https://www.arducam.com/product/arducam-ov7251-mipi-0-31mp-monochrome-global-shutter-camera-module-raspberry-pi/>
-12. Companion Computer
+11. Companion Computer
     1. Raspberry PI 4 OKDO Pro Starter Kit
+
+* Recommended VR HeadSet: Skyzone cobra x v2
