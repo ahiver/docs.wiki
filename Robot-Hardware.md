@@ -4,7 +4,7 @@
 4. FPV Camera: Caddx Ant 1.8mm. 1200TVL 16:9.
 5. Video Transmitter: JHEMCU RuiBet Tran-3016W 5.8G 40CH 1.6W.
 6. Antena: Foxeer Lollipop 4 V4 5.8G.
-7. RX Frequency 915МHz: ELRS.
+7. RX HappyModels ELRS Frequency 915МHz.
 8. Propellers: HQprop. 7X3.5X3.
 9. Power supply: CNHL 2200mAh.
 10. VIO Camera
