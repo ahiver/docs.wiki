@@ -68,6 +68,8 @@ Use Setup -> Mandatory Hardware -> Servo Output to adjust mapping to correspond 
 
 In Ardupilot Motors naming
 
+With correct mapping between position and Motor until you get the following assignment:
+
 A is forward right motor
 
 B - backward right
@@ -76,7 +78,9 @@ C - backward left
 
 D - forward left
 
-Numbers on diagrams are motor positions
+SpeedyBee f403 motors layout on ESC:
+
+![F405-V3-14](https://github.com/ahiver/docs/assets/132704936/1995263e-5e91-4a12-a1bb-820e463ade4f)
 
 ![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
 
