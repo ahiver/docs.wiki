@@ -51,6 +51,17 @@ Setup -> Accel Calibration
 Calibrate Accelerometer
 Calibrate Level
 
+## Radio
+
+Setup -> Radio Calibration
+
+
+## Motors
+
+Enable DShot600 ESC protocol
+
+MOT_PWM_TYPE 6
+
 ## Battery Monitor
 Defaults are invalid for SpeedyBee f405v3
 
@@ -65,9 +76,3 @@ Defaults are invalid for SpeedyBee f405v3
 [BATT_AMP_PERVLT](https://ardupilot.org/copter/docs/parameters.html#batt-amp-pervlt) = 52.7
 
 To estimate scales: Setup -> Optional Hardware -> Battery Monitor
-
-### Motors
-
-Enable DShot600 ESC protocol
-
-MOT_PWM_TYPE 6
