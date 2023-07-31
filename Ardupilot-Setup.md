@@ -60,11 +60,11 @@ Setup -> Radio Calibration
 
 Enable DShot600 ESC protocol
 
-![Screenshot 2023-07-31 18:09:31](https://github.com/ahiver/docs/assets/132704936/a82a5290-a0fe-46ca-ad60-b38703f7e664)
-
 Use Setup -> Optional Hardware -> Motor Test to check motor mapping
 
 Use Setup -> Mandatory Hardware -> Servo Output to adjust mapping to correspond to the selected frame
+
+![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
 
 MOT_PWM_TYPE 6
 
