@@ -51,4 +51,14 @@ Setup -> Accel Calibration
 Calibrate Accelerometer
 Calibrate Level
 
+## Battery Monitor
+Defaults are invalid for SpeedyBee f405v3
+[BATT_MONITOR](https://ardupilot.org/copter/docs/parameters.html#batt-monitor) = 4
+[BATT_VOLT_PIN](https://ardupilot.org/copter/docs/parameters.html#batt-volt-pin) = 10
+[BATT_CURR_PIN](https://ardupilot.org/copter/docs/parameters.html#batt-curr-pin) = 11
+[BATT_VOLT_MULT](https://ardupilot.org/copter/docs/parameters.html#batt-volt-mult) = 10.885
+[BATT_AMP_PERVLT](https://ardupilot.org/copter/docs/parameters.html#batt-amp-pervlt) = 52.7
+
+To estimate scales: Setup -> Optional Hardware -> Battery Monitor
+
 
