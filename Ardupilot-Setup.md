@@ -62,11 +62,25 @@ Enable DShot600 ESC protocol
 
 MOT_PWM_TYPE 6
 
-Use Setup -> Optional Hardware -> Motor Test to check motor mapping
-
 Use Setup -> Mandatory Hardware -> Servo Output to adjust mapping to correspond to the selected frame
 
-In Ardupilot Motors naming
+SpeedyBee f403 motors layout on ESC:
+
+![F405-V3-14](https://github.com/ahiver/docs/assets/132704936/1995263e-5e91-4a12-a1bb-820e463ade4f)
+
+![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
+
+Result mapping:
+
+Pos 1: Motor 4
+
+Pos 2: Motor 1
+
+Pos 3: Motor 2
+
+Pos 4: Motor 3
+
+Use Setup -> Optional Hardware -> Motor Test to check motor mapping
 
 With correct mapping between position and Motor until you get the following assignment:
 
@@ -77,12 +91,6 @@ B - backward right
 C - backward left
 
 D - forward left
-
-SpeedyBee f403 motors layout on ESC:
-
-![F405-V3-14](https://github.com/ahiver/docs/assets/132704936/1995263e-5e91-4a12-a1bb-820e463ade4f)
-
-![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
 
 In Ardupilot 
 ## Battery Monitor
