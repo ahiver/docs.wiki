@@ -1,0 +1,24 @@
+### Create Ardupilot Custom Build
+https://custom.ardupilot.org/
+
+For visual odometry EKF3, EKF3_EXTNAV, VISUALODOM features are needed.
+
+{"selected_features": ["EKF3", "EKF3_EXTNAV", "TEMPCAL", "VISUALODOM", "SBUS Output", "BATTERY_SMBUS", "Camera", "Camera_MAVLink", "Camera_Servo", "RUNCAM", "AK09916", "BMM150", "HMC5843", "ICM20948", "IST8308", "LIS3MDL", "MMC3416", "QMC5883L", "RM3100", "MODE_BRAKE", "MODE_FLIP", "MODE_GUIDED_NOGPS", "MODE_SYSTEMID", "MODE_TURTLE", "MODE_ZIGZAG", "KILL_IMU", "FILESYSTEM_MISSION", "FILESYSTEM_PARAM", "FILESYSTEM_ROMFS", "FILESYSTEM_SYS", "UBLOX", "GENERATOR", "MSP", "MSP_COMPASS", "MSP_DISPLAYPORT", "MSP_GPS", "LED_CONTROL", "NOTIFY_NCP5623", "NOTIFY_NEOPIXEL", "NOTIFY_PROFILED", "PLAY_TUNE", "TONEALARM", "OSD", "OSD_PARAM", "OSD_SIDEBARS", "ADVANCED_FAILSAFE", "BARO_WIND_COMP", "DISPLAY", "GyroFFT", "NMEA_OUTPUT", "SDCARD_FORMATTING", "PrecLand", "PrecLand - Companion", "PrecLand - IRLock", "RC_CRSF", "RC_IBUS", "RC_Protocol", "RC_SBUS", "RC_SRXL", "RC_SRXL2", "RC_ST24", "RC_SUMD", "AIRSPEED", "BEACON", "GPS_MOVING_BASELINE", "MSP_BARO", "RPM", "RPM_ESC_TELEM", "RPM_HARMONIC_NOTCH", "RPM_PIN", "SPL06", "AUX_FUNCTION_STRINGS", "CRSF", "FrSky", "FrSky D", "FrSky SPort", "FrSky SPort PassThrough", "HIGHLAT2", "HOTT", "LTM", "SPEKTRUM", "QUAD", "SMARTAUDIO", "VIDEO_TX"], "git_hash_short": "9f9be8da0f"}
+
+### Flash Firmware using STM32CubeProgrammer
+
+- Hold down the board’s DFU button or temporarily bridge its “BOOT” pins, and plug in a USB cable (attached to your PC). Release button or unbridge once powered.
+- Select the connection method: USB
+- Make sure a USB port shows…that means the board is detected in DFU mode.
+- Press “Connect”
+- Then the boards cpu specifics will appear here.
+- Press “Open file” to select the “arduXXX_with_bl.hex” file you downloaded.
+- Press “Download” to flash the file to the board.
+
+The file name will appear in the tab.
+https://ardupilot.org/copter/docs/common-loading-firmware-onto-chibios-only-boards.html
+
+### Tune Ardupilot with Mission Planner
+
+
+
