@@ -66,4 +66,6 @@ Defaults are invalid for SpeedyBee f405v3
 
 To estimate scales: Setup -> Optional Hardware -> Battery Monitor
 
-
+### Motors
+Enable DShot600 ESC protocol
+MOT_PWM_TYPE 6
