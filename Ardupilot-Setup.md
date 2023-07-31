@@ -66,9 +66,19 @@ Use Setup -> Optional Hardware -> Motor Test to check motor mapping
 
 Use Setup -> Mandatory Hardware -> Servo Output to adjust mapping to correspond to the selected frame
 
+In Ardupilot Motors naming
+
+A is forward right motor
+
+B - backward right
+
+C - backward left
+
+D - forward left
+
 ![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
 
-
+In Ardupilot 
 ## Battery Monitor
 Defaults are invalid for SpeedyBee f405v3
 
