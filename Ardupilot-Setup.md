@@ -82,7 +82,7 @@ Pos 4: Motor 3
 
 Use Setup -> Optional Hardware -> Motor Test to check motor mapping
 
-With correct mapping between position and Motor until you get the following assignment:
+With correct mapping between position and Motor you get the following assignment:
 
 A is forward right motor
 
