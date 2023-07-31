@@ -42,3 +42,6 @@ Size in inch: 7
 Battery cellcount: 6
 
 ![Screenshot 2023-07-31 10:37:14](https://github.com/ahiver/docs/assets/132704936/dcbf5f8b-2320-4da6-b1bf-71b867683f2a)
+
+![Screenshot 2023-07-31 10:40:31](https://github.com/ahiver/docs/assets/132704936/9d72259e-d1f7-4d6f-ac1c-c813b1061389)
+
