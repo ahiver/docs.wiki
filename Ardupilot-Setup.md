@@ -60,13 +60,14 @@ Setup -> Radio Calibration
 
 Enable DShot600 ESC protocol
 
+MOT_PWM_TYPE 6
+
 Use Setup -> Optional Hardware -> Motor Test to check motor mapping
 
 Use Setup -> Mandatory Hardware -> Servo Output to adjust mapping to correspond to the selected frame
 
 ![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
 
-MOT_PWM_TYPE 6
 
 ## Battery Monitor
 Defaults are invalid for SpeedyBee f405v3
