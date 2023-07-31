@@ -92,7 +92,6 @@ C - backward left
 
 D - forward left
 
-In Ardupilot 
 ## Battery Monitor
 Defaults are invalid for SpeedyBee f405v3
 
