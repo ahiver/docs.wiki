@@ -76,6 +76,8 @@ C - backward left
 
 D - forward left
 
+Numbers on diagrams are motor positions
+
 ![motororder-quad-x-2d](https://github.com/ahiver/docs/assets/132704936/bef63af1-1427-4181-bc05-8e354b2fba69)
 
 In Ardupilot 
