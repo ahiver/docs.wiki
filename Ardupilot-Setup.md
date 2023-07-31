@@ -20,5 +20,14 @@ https://ardupilot.org/copter/docs/common-loading-firmware-onto-chibios-only-boar
 
 ### Tune Ardupilot with Mission Planner
 
+Make sure that freemem > 20Kb (better 64Kb)
+
+Decreasing memory usage:
+- Make sure IMU Batch Sampling (used for FFT analysis) is not running by setting [INS_LOG_BAT_MASK](https://ardupilot.org/copter/docs/parameters.html#ins-log-bat-mask) = 0.
+- Try temporarily disabling logging by setting [LOG_BACKEND_TYPE](https://ardupilot.org/copter/docs/parameters.html#log-backend-type) to 0, then returning to 1 (default) after calibrating.
+- Reduce the size of [LOG_FILE_BUFSIZE](https://ardupilot.org/copter/docs/parameters.html#log-file-bufsize). However, lowering below 16KB can introduce small gaps in the log. This may be used temporarily to download terrain or calibrate compass.
+- Disable Terrain Following temporarily by setting [TERRAIN_ENABLE](https://ardupilot.org/copter/docs/parameters.html#terrain-enable) to 0.
+- Disable SmartRTL on Copter by setting [SRTL_POINTS](https://ardupilot.org/copter/docs/parameters.html#srtl-points) = 0.
+ 
 
 
