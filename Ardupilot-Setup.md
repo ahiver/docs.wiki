@@ -136,7 +136,7 @@ Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt
 
 4. Solve system of equations with measured values for _curr_pin_analog_source->voltage_average() and current_amps
 
-![1690879405161](https://github.com/ahiver/docs/assets/132704936/a5f3444c-9774-46bc-a4cb-d6e4777a55f3)
+![1690879405161](https://github.com/ahiver/docs/assets/132704936/4143aa64-8d5d-4b0d-82f0-30d6bbeb8ff9)
 
 [BATT_AMP_OFFSET](https://ardupilot.org/copter/docs/parameters.html#batt-amp-offset) = 0.049
 
