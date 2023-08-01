@@ -116,6 +116,32 @@ Defaults are invalid for SpeedyBee f405v3
 
 [BATT_VOLT_MULT](https://ardupilot.org/copter/docs/parameters.html#batt-volt-mult) = 10.885
 
-[BATT_AMP_PERVLT](https://ardupilot.org/copter/docs/parameters.html#batt-amp-pervlt) = 52.7
-
 To estimate scales: Setup -> Optional Hardware -> Battery Monitor
+
+Formula for current evaluation from Ardupilot sources:
+
+current_amps = (_curr_pin_analog_source->voltage_average() - _cur_amp_offset) * _curr_amp_per_volt
+
+_cur_amp_offset corresponds to BATT_AMP_OFFSET
+
+_curr_amp_per_volt corresponds to BATT_AMP_PERVOLT
+
+Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt
+
+1. Set BATT_AMP_OFFSET = 0, BATT_AMP_PERVOLT = 1
+
+2. Measure real current using multimeter attached between battery and fcu in two states (current_amps): disarmed and armed. Also write down corresponding battery_current value shown in ardupilot (_curr_pin_analog_source->voltage_average()).
+
+3. Values of battery_current will stand for corresponding _curr_pin_analog_source->voltage_average() values
+
+4. Solve system of equations with measured values for _curr_pin_analog_source->voltage_average() and current_amps
+
+![1690879405161](https://github.com/ahiver/docs/assets/132704936/a5f3444c-9774-46bc-a4cb-d6e4777a55f3)
+
+[BATT_AMP_OFFSET](https://ardupilot.org/copter/docs/parameters.html#batt-amp-offset) = 0.049
+
+[BATT_AMP_PERVLT](https://ardupilot.org/copter/docs/parameters.html#batt-amp-pervlt) = 27.27
+
+
+
+
