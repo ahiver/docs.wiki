@@ -55,6 +55,17 @@ Calibrate Level
 
 Setup -> Radio Calibration
 
+Channels mapping:
+
+Channel 7 to use for flight mode control: 
+
+FLTMODE_CH = 7
+
+RC7_OPTION = 0
+
+Arm/Disarm switch on Channel 5:
+
+RC5_OPTION = 153
 
 ## Motors
 
@@ -91,6 +102,8 @@ B - backward right
 C - backward left
 
 D - forward left
+
+
 
 ## Battery Monitor
 Defaults are invalid for SpeedyBee f405v3
