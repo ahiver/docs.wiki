@@ -106,7 +106,10 @@ D - forward left
 
 
 ## Battery Monitor
+
 Defaults are invalid for SpeedyBee f405v3
+
+I used the following:
 
 [BATT_MONITOR](https://ardupilot.org/copter/docs/parameters.html#batt-monitor) = 4
 
