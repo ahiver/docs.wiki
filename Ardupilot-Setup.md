@@ -67,6 +67,10 @@ Arm/Disarm switch on Channel 5:
 
 RC5_OPTION = 153
 
+Reverse pitch if needed:
+
+RC2_REVERSED 1
+
 ## Motors
 
 Enable DShot600 ESC protocol
