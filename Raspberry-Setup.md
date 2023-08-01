@@ -20,4 +20,14 @@ Ask for ip from server using dhcp
 
 `dhclient eth0 -v` 
 
-To configure the network interfaces based on interface definitions in the file /etc/network/interfaces you can use ifup and ifdown commands.
+Configure eth0 permanently
+
+cd /etc/netplan
+
+sudo nano 50-cloud-init.yaml
+```
+      ethernets:
+        renderer: networkd
+        eth0:
+            dhcp4: true``
+```
