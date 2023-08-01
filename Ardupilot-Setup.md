@@ -120,13 +120,13 @@ To estimate scales: Setup -> Optional Hardware -> Battery Monitor
 
 Formula for current evaluation from Ardupilot sources:
 
-current_amps = (_curr_pin_analog_source->voltage_average() - _cur_amp_offset) * _curr_amp_per_volt
+`current_amps = (_curr_pin_analog_source->voltage_average() - _cur_amp_offset) * _curr_amp_per_volt`
 
 _cur_amp_offset corresponds to BATT_AMP_OFFSET
 
 _curr_amp_per_volt corresponds to BATT_AMP_PERVOLT
 
-Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt
+Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt:
 
 1. Set BATT_AMP_OFFSET = 0, BATT_AMP_PERVOLT = 1
 
