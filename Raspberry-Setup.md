@@ -22,12 +22,15 @@ Ask for ip from server using dhcp
 
 Configure eth0 permanently
 
-cd /etc/netplan
+`cd /etc/netplan`
 
-sudo nano 50-cloud-init.yaml
+`sudo nano 50-cloud-init.yaml`
+
 ```
       ethernets:
         renderer: networkd
         eth0:
             dhcp4: true``
 ```
+
+`sudo netplan apply`
