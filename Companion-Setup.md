@@ -15,3 +15,5 @@ Enable eth0
 Ask for ip from server using dhcp
 
 `dhclient eth0 -v` 
+
+To configure the network interfaces based on interface definitions in the file /etc/network/interfaces you can use ifup and ifdown commands.
