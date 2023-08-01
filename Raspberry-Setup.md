@@ -1,3 +1,7 @@
+User Raspberry Pi Imager for preparing bootable sd card with Ubuntu
+
+Ubuntu 20.04.5 LTS (64-bit)
+
 # System Utils
 
 `sudo apt install iwconfig`
