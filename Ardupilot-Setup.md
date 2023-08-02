@@ -149,6 +149,13 @@ Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt:
 
 [BATT_AMP_PERVLT](https://ardupilot.org/copter/docs/parameters.html#batt-amp-pervlt) = 27.27
 
+## After First flight without goggles
+
+Increase thrust/attitude ratio from 0.1 to make throttle more responsive. Comfortable value depends on drone weight. 
+ATC_THR_MIX_MAN = 0.3
+(careful, too high values may cause high jump of the copter on start)
 
 
+PSC_ACCZ_P = MOT_THST_HOVER * 2 = 0.4
 
+PSC_ACCZ_P = MOT_THST_HOVER * 2 = 0.4
