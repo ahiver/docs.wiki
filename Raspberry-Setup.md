@@ -24,6 +24,7 @@ sudo apt install iwconfig
 sudo apt install ip
 sudo apt install ifconfig
 sudo apt-get install htop
+```
 
 # Configure eth0 and wifi access point
 
