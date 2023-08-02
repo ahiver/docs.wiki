@@ -73,7 +73,7 @@ Apply netplan configuration
 
 `sudo netplan apply`
 
-# Open_vins Setup
+# Install our project dependencies
 ```
 cd ~
 mkdir bees
@@ -89,4 +89,32 @@ select ROS install type:
 
    3. ROS-Base: (Bare Bones) ROS packaging, build, and communication libraries. No GUI tools.
     
+It includes:
+- ROS
+- Mavros
+- Open VINS
+- ov7251 support
+./install/install_robot_utils.bash
+./install/install_robot_services.bash
+
+# Enable link to FCU through GPIO
+
+FC.R3 <->  PIN 08: GPIO14(TXD0, UART) yellow
+
+FC.T3 <-> PIN 10: GPIO15 (RXD0, UART) green
+
+G <-> PIN 14 black
+
+Ardupilot:
+
+SERIAL3_PROTOCOL = 2 (MavLink 2)
+SERIAL3_BAUD = 921
+
+sudo nano /boot/firmware/config.txt
+
+# enable gpio uart
+enable_uart=1
+# disable bluetooth, it conflicts with uart on raspberry
+dtoverlay=pi3-disable-bt
+
 
