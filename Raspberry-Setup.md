@@ -4,30 +4,26 @@ Ubuntu 20.04.5 LTS (64-bit)
 
 # Switch off unattended updates
 
+```
 sudo systemctl stop unattended-upgrades
-
 sudo apt-get purge unattended-upgrades
+```
 
 # Update/Upgrade packages
 
+```
 sudo apt update
-
 sudo apt upgrade
-
 sudo apt autoremove
-
 sudo reboot
-
+``
 
 # System Utils
-
-`sudo apt install iwconfig`
-
-`sudo apt install ip`
-
-`sudo apt install ifconfig`
-
-`sudo apt-get install htop`
+```
+sudo apt install iwconfig
+sudo apt install ip
+sudo apt install ifconfig
+sudo apt-get install htop
 
 # Configure eth0 and wifi access point
 
