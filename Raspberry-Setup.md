@@ -36,11 +36,11 @@ Ask for ip from server using dhcp
 
 `dhclient eth0 -v` 
 
+```
 sudo apt-get install NewtorkManager
-
-`cd /etc/netplan`
-
-`sudo nano 50-cloud-init.yaml`
+cd /etc/netplan`
+sudo nano 50-cloud-init.yaml`
+```
 
 ```
 network:
