@@ -84,7 +84,7 @@ git clone https://github.com/ahiver/scripts.git
 
 ```
 cd scripts
-./robot_install_ubuntu.sh
+yes | ./robot_install_ubuntu.sh
 ```
 select ROS install type:
 
