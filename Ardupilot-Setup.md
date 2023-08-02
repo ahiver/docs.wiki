@@ -161,3 +161,11 @@ PSC_ACCZ_P = MOT_THST_HOVER * 2 = 0.4
 PSC_ACCZ_P = MOT_THST_HOVER * 2 = 0.4
 
 Adjust MOT_SPIN_ARM and MOT_SPIN_MIN
+
+# Mavlink connection to uart
+
+Ardupilot:
+
+SERIAL3_PROTOCOL = 2 (MavLink 2)
+
+SERIAL3_BAUD = 921
