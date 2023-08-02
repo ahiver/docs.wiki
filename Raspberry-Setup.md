@@ -117,4 +117,21 @@ enable_uart=1
 # disable bluetooth, it conflicts with uart on raspberry
 dtoverlay=pi3-disable-bt
 
+Disable onboard Bluetooth devices.
 
+$ echo "dtoverlay=disable-bt" | sudo tee -a /boot/config.txt
+
+Disable systemd service that initializes Bluetooth Modems connected by UART.
+
+$ sudo systemctl disable hciuart
+Reboot Raspberry Pi device.
+
+$ sudo reboot
+Ensure that Bluetooth devices are not available.
+
+$ hcitool dev
+
+
+dtoverlay=uart4
+
+uart4: Pins  TX 8, RX 9
