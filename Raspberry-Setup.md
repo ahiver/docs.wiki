@@ -2,13 +2,13 @@ User Raspberry Pi Imager for preparing bootable sd card with Ubuntu
 
 Ubuntu 20.04.5 LTS (64-bit)
 
-Switch off unattended updates
+# Switch off unattended updates
 
 sudo systemctl stop unattended-upgrades
 
 sudo apt-get purge unattended-upgrades
 
-Update/Upgrade packages
+# Update/Upgrade packages
 
 sudo apt update
 
