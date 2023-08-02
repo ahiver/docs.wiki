@@ -93,9 +93,9 @@ It includes:
 - ROS
 - Mavros
 - Open VINS
-- ov7251 support
-./install/install_robot_utils.bash
-./install/install_robot_services.bash
+- ov7251 camera support
+- mavproxy
+- services to start evertything on load
 
 # Enable link to FCU through GPIO
 
