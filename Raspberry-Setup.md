@@ -87,6 +87,7 @@ cd scripts
 ./robot_install_ubuntu.sh
 ```
 select ROS install type:
+
    3. ROS-Base: (Bare Bones) ROS packaging, build, and communication libraries. No GUI tools.
     
 
