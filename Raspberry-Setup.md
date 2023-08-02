@@ -81,5 +81,12 @@ mkdir bees
 cd bees
 git clone https://github.com/ahiver/scripts.git
 ```
-# Get hiver Scripts 
+
+```
+cd scripts
+./robot_install_ubuntu.sh
+```
+select ROS install type:
+   3. ROS-Base: (Bare Bones) ROS packaging, build, and communication libraries. No GUI tools.
+    
 
