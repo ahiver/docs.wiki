@@ -2,6 +2,23 @@ User Raspberry Pi Imager for preparing bootable sd card with Ubuntu
 
 Ubuntu 20.04.5 LTS (64-bit)
 
+Switch off unattended updates
+
+sudo systemctl stop unattended-upgrades
+
+sudo apt-get purge unattended-upgrades
+
+Update/Upgrade packages
+
+sudo apt update
+
+sudo apt upgrade
+
+sudo apt autoremove
+
+sudo reboot
+
+
 # System Utils
 
 `sudo apt install iwconfig`
@@ -12,25 +29,47 @@ Ubuntu 20.04.5 LTS (64-bit)
 
 `sudo apt-get install htop`
 
+# Configure eth0 and wifi access point
+
 Enable eth0
 
-`sido ifconfig eth0 up`
+`sudo ifconfig eth0 up`
 
 Ask for ip from server using dhcp
 
 `dhclient eth0 -v` 
 
-Configure eth0 permanently
+sudo apt-get install NewtorkManager
 
 `cd /etc/netplan`
 
 `sudo nano 50-cloud-init.yaml`
 
 ```
-      ethernets:
+network:
+    version: 2
+    wifis:
+        renderer: NetworkManager
+        wlan0:
+            access-points:
+                bee:
+                    password: "wifionbee"
+                    mode: ap
+            dhcp4: true
+            addresses: [192.168.11.1/24]
+            optional: true
+    ethernets:
         renderer: networkd
         eth0:
-            dhcp4: true``
+            dhcp4: true
+            optional: true
+
 ```
+
+Generate config for NetworkManager
+
+`sudo netplan generate`
+
+Apply netplan configuration
 
 `sudo netplan apply`
