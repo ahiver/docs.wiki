@@ -73,3 +73,13 @@ Generate config for NetworkManager
 Apply netplan configuration
 
 `sudo netplan apply`
+
+# Open_vins Setup
+```
+cd ~
+mkdir bees
+cd bees
+git clone https://github.com/ahiver/scripts.git
+```
+# Get hiver Scripts 
+
