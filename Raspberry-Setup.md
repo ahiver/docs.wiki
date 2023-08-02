@@ -36,6 +36,8 @@ Ask for ip from server using dhcp
 
 `dhclient eth0 -v` 
 
+Update netplan configuration
+
 ```
 sudo apt-get install NewtorkManager
 cd /etc/netplan`
