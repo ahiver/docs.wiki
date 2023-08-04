@@ -159,6 +159,24 @@ adjust pids if any oscilations are seen
 
 https://ardupilot.org/copter/docs/initial-tuning-flight.html
 
+## Manual Tunning of Roll and Pitch (in case of oscillations and overshooting)
+
+Manual tuning may be required to provide a stable tune before Autotune is run, or if Autotune does not produce an acceptable tune. The process below can be done on roll and pitch at the same time for a quick manual tune provided the aircraft is symmetrical. If the aircraft is not symmetrical, then the process should be done for roll and pitch individually.
+
+The pilot should be especially careful to ensure that ATC_THR_MIX_MAN and MOT_THST_HOVER are set correctly before manual tuning is started.
+
+If using[ Transmitter based tuning](https://ardupilot.org/copter/docs/common-transmitter-tuning.html#common-transmitter-tuning), set the minimum value of the tuning range to the current safe value and the upper range to approximately 4 times the current value.
+
+For each axis:
+- If the vehicle already oscillates in an axis, first lower the P, D, and I terms in 50% steps until stable, before starting manual tuning.
+- Increase the D term in steps of 50% until oscillation is observed
+- Reduce the D term in steps of 10% until the oscillation disappears
+- Reduce the D term by a further 25%
+- Increase the P term in steps of 50% until oscillation is observed
+- Reduce the P term in steps of 10% until the oscillation disappears
+- Reduce the P term by a further 25%
+- Each time the P term is changed set the I term equal to the P term.
+
 ## Fly in Altitude hold mode
 
 - [MOT_HOVER_LEARN](https://ardupilot.org/copter/docs/parameters.html#mot-hover-learn) = 2
@@ -208,24 +226,6 @@ PSC_ACCZ_P = MOT_THST_HOVER * 2 = 0.4
 PSC_ACCZ_I = MOT_THST_HOVER * 2 = 0.4
 
 Adjust MOT_SPIN_ARM and MOT_SPIN_MIN
-
-## Manual Tunning of Roll and Pitch (in case of oscillations and overshooting)
-
-Manual tuning may be required to provide a stable tune before Autotune is run, or if Autotune does not produce an acceptable tune. The process below can be done on roll and pitch at the same time for a quick manual tune provided the aircraft is symmetrical. If the aircraft is not symmetrical, then the process should be done for roll and pitch individually.
-
-The pilot should be especially careful to ensure that ATC_THR_MIX_MAN and MOT_THST_HOVER are set correctly before manual tuning is started.
-
-If using[ Transmitter based tuning](https://ardupilot.org/copter/docs/common-transmitter-tuning.html#common-transmitter-tuning), set the minimum value of the tuning range to the current safe value and the upper range to approximately 4 times the current value.
-
-For each axis:
-- If the vehicle already oscillates in an axis, first lower the P, D, and I terms in 50% steps until stable, before starting manual tuning.
-- Increase the D term in steps of 50% until oscillation is observed
-- Reduce the D term in steps of 10% until the oscillation disappears
-- Reduce the D term by a further 25%
-- Increase the P term in steps of 50% until oscillation is observed
-- Reduce the P term in steps of 10% until the oscillation disappears
-- Reduce the P term by a further 25%
-- Each time the P term is changed set the I term equal to the P term.
 
 # Mavlink connection to uart
 
