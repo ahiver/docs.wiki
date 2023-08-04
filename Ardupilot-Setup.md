@@ -149,6 +149,28 @@ Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt:
 
 [BATT_AMP_PERVLT](https://ardupilot.org/copter/docs/parameters.html#batt-amp-pervlt) = 27.27
 
+## First Test flight
+
+MOT_HOVER_LEARN = 2
+
+### Fly in stabilize mode
+
+adjust pids if any oscilations are seen
+
+https://ardupilot.org/copter/docs/initial-tuning-flight.html
+
+### Fly in Altitude hold mode
+
+- [MOT_HOVER_LEARN](https://ardupilot.org/copter/docs/parameters.html#mot-hover-learn) = 2
+
+- Take off in STABILIZE and increase altitude to 5m
+
+- Switch to AltHold and be ready to switch back to STABILIZE.
+
+- Ensure the aircraft has spent at least 30 seconds in hover to let the hover throttle parameter converge to the correct value. 
+
+- Land and disarm the aircraft.
+
 ## After First flight without goggles
 
 Increase thrust/attitude ratio from 0.1 to make throttle more responsive. Comfortable value depends on drone weight. 
@@ -169,3 +191,5 @@ Ardupilot:
 SERIAL3_PROTOCOL = 2 (MavLink 2)
 
 SERIAL3_BAUD = 921
+
+Test fly (hover) in AltHold or Loiter until the hover thrust value has been learned. You will know this has happened when it is hovering with the throttle at mid stick. Or you can hover in any mode and then review the log and look at the average CTUN>Tho value.
