@@ -175,6 +175,18 @@ https://ardupilot.org/copter/docs/initial-tuning-flight.html
 
 - [PSC_ACCZ_P](https://ardupilot.org/copter/docs/parameters.html#psc-accz-p) to [MOT_THST_HOVER](https://ardupilot.org/copter/docs/parameters.html#mot-thst-hover)
 
+
+
+If AltHold starts to oscillate up and down the position and velocity controllers may need to be reduced by 50%
+- PSC_POSZ_P
+Position (vertical) controller P gain.
+Converts the difference between the desired altitude and actual altitude into a climb or descent rate which is passed to the throttle rate controller (1.000 to 3.000)
+
+- PSC_VELZ_P
+Velocity (vertical) controller P gain.
+Converts the difference between desired vertical speed and actual speed into a desired acceleration that is passed to the throttle acceleration controller (1.000 to 8.000)
+
+
 **Potential Problems:**
 - High vibrations can lead to the copter rapidly climbing as soon as altitude hold is engaged.
 Copter slowly descends or climbs until the pilot retakes control in stabilize. Normally this is caused by not having the throttle stick in the mid position. This commonly happens when the pilot is switching into AltHold from a manual flight mode (like Stabilize) on a copter that does not hover at mid throttle.
