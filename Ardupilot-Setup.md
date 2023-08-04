@@ -155,7 +155,7 @@ adjust pids if any oscilations are seen
 
 https://ardupilot.org/copter/docs/initial-tuning-flight.html
 
-### Fly in Altitude hold mode
+## Fly in Altitude hold mode
 
 - [MOT_HOVER_LEARN](https://ardupilot.org/copter/docs/parameters.html#mot-hover-learn) = 2
 
