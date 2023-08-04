@@ -171,6 +171,10 @@ https://ardupilot.org/copter/docs/initial-tuning-flight.html
 
 - Land and disarm the aircraft.
 
+- [PSC_ACCZ_I](https://ardupilot.org/copter/docs/parameters.html#psc-accz-i) to 2 x [MOT_THST_HOVER](https://ardupilot.org/copter/docs/parameters.html#mot-thst-hover)
+
+- [PSC_ACCZ_P](https://ardupilot.org/copter/docs/parameters.html#psc-accz-p) to [MOT_THST_HOVER](https://ardupilot.org/copter/docs/parameters.html#mot-thst-hover)
+
 ## After First flight without goggles
 
 Increase thrust/attitude ratio from 0.1 to make throttle more responsive. Comfortable value depends on drone weight. 
