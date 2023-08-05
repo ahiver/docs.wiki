@@ -213,6 +213,8 @@ For each axis:
 
 - Switch to AltHold and be ready to switch back to STABILIZE.
 
+- Throttle should be at middle position otherwise drone will slowly descend or ascend.
+
 - Ensure the aircraft has spent at least 30 seconds in hover to let the hover throttle parameter converge to the correct value. 
 
 - Land and disarm the aircraft.
