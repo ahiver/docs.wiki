@@ -151,6 +151,12 @@ Steps I used to calculate _cur_amp_offset and _curr_amp_per_volt:
 
 ## Flight Modes
 
+Set channel
+
+[FLTMODE_CH](https://ardupilot.org/copter/docs/parameters.html#fltmode-ch) = 7
+
+https://ardupilot.org/copter/docs/parameters.html#fltmode-ch
+
 Assign AltHold, Landing, AutoTune modes
 
 ## Test Fly in stabilize mode
@@ -158,6 +164,28 @@ Assign AltHold, Landing, AutoTune modes
 adjust pids if any oscilations are seen
 
 https://ardupilot.org/copter/docs/initial-tuning-flight.html
+
+The first priority when tuning an multirotor aircraft is to establish a stable tune, free of oscillations, that can be used to do further tests.
+
+Arm the aircraft in STABILIZE
+
+Increase the throttle slowly until the aircraft leaves the ground
+
+If the aircraft starts to oscillate immediately abort the takeoff and/or land the aircraft
+
+Reduce all the following parameters by 50%
+
+[ATC_RAT_PIT_P](https://ardupilot.org/copter/docs/parameters.html#atc-rat-pit-p-ac-attitudecontrol-multi)
+
+[ATC_RAT_PIT_I](https://ardupilot.org/copter/docs/parameters.html#atc-rat-pit-i-ac-attitudecontrol-multi)
+
+[ATC_RAT_PIT_D](https://ardupilot.org/copter/docs/parameters.html#atc-rat-pit-d-ac-attitudecontrol-multi)
+
+[ATC_RAT_RLL_P](https://ardupilot.org/copter/docs/parameters.html#atc-rat-rll-p-ac-attitudecontrol-multi)
+
+[ATC_RAT_RLL_I](https://ardupilot.org/copter/docs/parameters.html#atc-rat-rll-i-ac-attitudecontrol-multi)
+
+[ATC_RAT_RLL_D](https://ardupilot.org/copter/docs/parameters.html#atc-rat-rll-d-ac-attitudecontrol-multi)
 
 ## Manual Tunning of Roll and Pitch (in case of oscillations and overshooting)
 
