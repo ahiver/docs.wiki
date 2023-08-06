@@ -257,6 +257,151 @@ PSC_ACCZ_I = MOT_THST_HOVER * 2 = 0.4
 
 Adjust MOT_SPIN_ARM and MOT_SPIN_MIN
 
+## Autotune PIDs
+
+AutoTune attempts to automatically tune the Stabilize P, Rate P and D, and maximum rotational accelerations to provide the highest response without significant overshoot.
+
+There a number of problems that can prevent AutoTune from providing a good tune including:
+- Strong wind
+- High levels of gyro noise
+- Non-linear ESC response caused by incorrect value of[ MOT_THST_EXPO](https://ardupilot.org/copter/docs/parameters.html#mot-thst-expo)
+- Flexible frame or payload mount
+- Overly flexible vibration isolation mount
+- Very low setting for[ MOT_SPIN_MIN](https://ardupilot.org/copter/docs/parameters.html#mot-spin-min)
+- Overloaded propellers or motors
+
+Setup before Autotune
+1. Set up one flight mode switch position to be AltHold.
+2. Set an RC channel Auxiliary Function to AutoTune to allow you to turn the auto tuning on/off with a switch. You can also set the AUTOTUNE flight mode as a mode on your flight mode switch to activate AutoTune
+3. Remove the camera gimbal or any other parts of the frame that could wobble in flight
+4. Select which combination of axis (roll, pitch, yaw) you wish to tune using the AUTOTUNE_AXES
+Autotune axis bitmask
+1-byte bitmap of axes to autotune
+0 - Roll, 1 - Pitch, 2 - Yaw, 3 - YawD
+5. Set the autotune’s aggressiveness using the AUTOTUNE_AGGR parameter
+AUTOTUNE_AGGR Defines the bounce back used to detect size of the D term. (0.05 to 0.10) (0.1=agressive, 0.075=medium, 0.050=weak), normally start with the default 0.1.
+6. For large copters (with props at least 13inch or 33cm diameter) set the Rate Roll and Pitch filters to 10hz, these are:[ ATC_RAT_RLL_FLTT](https://ardupilot.org/copter/docs/parameters.html#atc-rat-rll-fltt-ac-attitudecontrol-multi),[ ATC_RAT_RLL_FLTD](https://ardupilot.org/copter/docs/parameters.html#atc-rat-rll-fltd-ac-attitudecontrol-multi),[ ATC_RAT_PIT_FLTT](https://ardupilot.org/copter/docs/parameters.html#atc-rat-pit-fltt-ac-attitudecontrol-multi),[ ATC_RAT_PIT_FLTD](https://ardupilot.org/copter/docs/parameters.html#atc-rat-pit-fltd-ac-attitudecontrol-multi), (in Copter-3.4 they are ATC_RAT_RLL_FILT and ATC_RAT_PIT_FILT)
+7. It is recommended to enable Battery Voltage Scaling of PID gains
+MOT_BAT_VOLT_MAX, MOT_BAT_VOLT_MIN, MOT_BAT_CURR_MAX
+
+Only MOT_BAT_VOLT_MAX, MOT_BAT_VOLT_MIN are useful for Autotune
+
+**How to invoke Autotune in AltHold**
+- Take off and put the copter into AltHold mode at a comfortable altitude.
+- Face the vehicle so that it will twitch at 90degrees from the direction the wind is blowing (i.e. if tuning Roll first, point the vehicle into the wind)
+- Switch to Autotune
+- Throttle, Roll, Pitch sticks should be in the middle positions
+- When the tune completes the copter will change back to the original PID gains.
+- Switch off Autotune then switch on Autotune to test the tuned PID gains
+- switch out of AUTOTUNE flight mode, to fly using the original PID gains
+- If you are happy with the autotuned PID gains switch back into AUTOTUNE flight mode and land and disarm to save the PIDs permanently.
+- If you DO NOT like the new PIDS, switch out of AUTOTUNE flight mode, to return to the original PIDs. The gains will not be saved when you disarm.
+- If you find after performing an AutoTune that the vehicle feels overly twitchy when flying Stabilize, AltHold or PosHold (but ok in more autonomous modes like Loiter, RTL, Auto) try increasing the ATC_INPUT_TC parameter to 0.25. 
+
+This smooths out the pilot’s input. Alternatively try reducing the AUTOTUNE_AGGR parameter (it should always be in the range 0.05 to 0.10) and try again.
+
+If the vehicle feels sloppy after the AutoTune, try increasing the AUTOTUNE_AGGR parameter as high as 0.10 and attempt the autotune again.
+
+ATC_INPUT_TC - Attitude control input time constant. Low numbers lead to sharper response, higher numbers to softer response (seconds 0 - 1)
+0.5 - Very Soft, 0.2 - Soft, 0.15 - Medium, 0.1 - Crisp, 0.05 - Very Crisp
+
+It is possible to invoke Autotune in PositionHold but better results in AltHold
+
+AutoTune performs a weak position hold if invoked from Loiter or PosHold flight modes (as opposed to AltHold) while doing an autotune. If using the AUTOTUNE flight mode, this weak position hold is also used.
+
+The altitude is maintained with the altitude hold controller so the vehicle will attempt to hold its current altitude when the sticks are placed with 10% of mid-throttle. It will climb or descend at up to 2.5m/s (this speed is adjustable with the PILOT_SPEED_UP and PILOT_SPEED_DN. The acceleration used to establish these speeds is set by PILOT_ACCEL_Z.
+
+PILOT_SPEED_UPPilot maximum vertical speed ascending (50 to 500)
+The maximum vertical ascending velocity the pilot may request in cm/s
+250
+PILOT_SPEED_DN
+Pilot maximum vertical speed descending (0 to 500ce)
+The maximum vertical descending velocity the pilot may request in cm/s. If 0 PILOT_SPEED_UP value is used.
+0
+PILOT_ACCEL_Z
+The vertical acceleration used when pilot is controlling the altitude (cm/s2)
+50 to 500
+250
+
+**If Autotune fails**
+
+If AutoTune has failed you will need to do a manual tune.
+
+Some signs that AutoTune has been successful are (besides DataFlash logs and Ground Control Station messages):
+- An increase in the values of[ ATC_ANG_PIT_P](https://ardupilot.org/copter/docs/parameters.html#atc-ang-pit-p) and[ ATC_ANG_RLL_P](https://ardupilot.org/copter/docs/parameters.html#atc-ang-rll-p).
+ATC_ANG_RLL_P:
+Roll axis angle controller P gain
+Roll axis angle controller P gain. Converts the error between the desired roll angle and actual angle to a desired roll rate
+3.000 to 12.000
+4.5
+ATC_ANG_PIT_P
+Pitch axis angle controller P gain
+Pitch axis angle controller P gain. Converts the error between the desired pitch angle and actual angle to a desired pitch rate
+3.000 to 12.000
+4.5
+[ATC_RAT_PIT_D](https://ardupilot.org/copter/docs/parameters.html#atc-rat-pit-d-ac-attitudecontrol-multi) and[ ATC_RAT_RLL_D](https://ardupilot.org/copter/docs/parameters.html#atc-rat-rll-d-ac-attitudecontrol-multi) are larger than[ AUTOTUNE_MIN_D](https://ardupilot.org/copter/docs/parameters.html#autotune-min-d).
+AUTOTUNE_MIN_D
+Defines the minimum D gain
+0.001 to 0.006
+0.001
+AutoTune will attempt to tune each axis as tight as the aircraft can tolerate.
+
+In some aircraft this can be unnecessarily responsive.
+
+A guide for most aircraft:
+
+[ATC_ANG_PIT_P](https://ardupilot.org/copter/docs/parameters.html#atc-ang-pit-p) should be reduced from 10 to 6
+
+[ATC_ANG_RLL_P](https://ardupilot.org/copter/docs/parameters.html#atc-ang-rll-p) should be reduced from 10 to 6
+
+[ATC_ANG_YAW_P](https://ardupilot.org/copter/docs/parameters.html#atc-ang-yaw-p) should be reduced from 10 to 6
+
+[ATC_RAT_YAW_P](https://ardupilot.org/copter/docs/parameters.html#atc-rat-yaw-p-ac-attitudecontrol-multi) should be reduced from 1 to 0.5
+
+[ATC_RAT_YAW_I](https://ardupilot.org/copter/docs/parameters.html#atc-rat-yaw-i-ac-attitudecontrol-multi):[ ATC_RAT_YAW_P]
+(https://ardupilot.org/copter/docs/parameters.html#atc-rat-yaw-p-ac-attitudecontrol-multi) x 0.1
+
+These values should only be changed if AutoTune produces higher values. Small aerobatic aircraft may prefer to keep these values as high as possible
+
+The full list of parameters that may be updated by AutoTune
+- Roll angular P gain ATC_ANG_RLL_P
+- Roll rate P, I and D gains ATC_RAT_RLL_P, ATC_RAT_RLL_I, ATC_RAT_RLL_D
+- Roll max acceleration ATC_ACCEL_R_MAX
+- Pitch angular P gain ATC_ANG_PIT_P
+- Pitch rate P, I and D gains ATC_RAT_PIT_P, ATC_RAT_PIT_I, ATC_RAT_PIT_D
+- Pitch max acceleration ATC_ACCEL_P_MAX
+- Yaw angular P gain ATC_ANG_YAW_P
+- Yaw rate P, I gain ATC_RAT_YAW_P, ATC_RAT_YAW_I, ATC_RAT_YAW_D
+- Yaw rate filter ATC_RAT_YAW_FLTT, ATC_RAT_YAW_FLTE (in AC3.6: ATC_RAT_YAW_FLT)
+- Yaw max acceleration ATC_ACCEL_Y_MAXRoll
+- pitch axis rate feed-forward is enabled (ATC_RATE_FF_ENAB)
+
+Be advised that AutoTune will engage from Stabilize, so don’t accidentally flip your AutoTune switch until you are in AltHold and ready to begin the procedure.
+
+As a general rule, for Pitch and Roll, P and I should be equal, and D should be 1/10th P. For Yaw, I should be 1/10th P and D = 0, in most cases.
+
+**Common Problems**
+- If the vehicle will not start tuning (i.e. it won’t twitch) even though it is in AutoTune mode then the problem is likely that the roll, pitch, yaw or throttle sticks are not exactly in the middle. 
+
+It may help to increase the deadzone on the RC input by increasing RC1_DZ, RC2_DZ, RC3_DZ and RC4_DZ to 50 (or higher).
+
+RC#_DZ:
+RC dead-zone¶
+PWM dead zone in microseconds around trim or bottom
+0 to 200PWM in microseconds
+20
+
+- If the AutoTune produces a sloppy vehicle, try increasing the AUTOTUNE_AGGR parameter (should never be above 0.1) and perform the AutoTune again.
+
+- If the AutoTune produces an overly twitchy vehicle try reducing the[ AUTOTUNE_AGGR](https://ardupilot.org/copter/docs/parameters.html#autotune-aggr) parameter (should never be below 0.05) and perform the AutoTune again.
+
+**Dataflash logging**
+ATUN (auto tune overview) and ATDE (auto tune details) messages are written to the dataflash logs.
+
+# Calibrate Compass
+
+# Test PosHold, RTL modes
+
 # Mavlink connection to uart
 
 Ardupilot:
