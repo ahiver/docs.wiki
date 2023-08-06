@@ -134,4 +134,6 @@ $ hcitool dev
 
 dtoverlay=uart4
 
-uart4: Pins  TX 8, RX 9
+Use uart4
+
+[Screenshot 2023-08-06 10:55:05](https://github.com/ahiver/docs/assets/132704936/7ad9ddb9-46ad-4497-97e1-2d045490925d)
