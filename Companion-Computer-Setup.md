@@ -93,3 +93,7 @@ Check video0 device appeared after reboot:
 # Launch Flight Controller MavROS node attached to usb com
 
 `rosrun mavros mavros_node _fcu_url:=/dev/ttyACM0:912600`
+
+# Set IMU stream rate to 300 hz
+
+`rosrun mavros mavsys rate --stream-id 1 300`
