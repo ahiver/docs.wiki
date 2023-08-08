@@ -411,3 +411,7 @@ SERIAL3_PROTOCOL = 2 (MavLink 2)
 SERIAL3_BAUD = 921
 
 Test fly (hover) in AltHold or Loiter until the hover thrust value has been learned. You will know this has happened when it is hovering with the throttle at mid stick. Or you can hover in any mode and then review the log and look at the average CTUN>Tho value.
+
+# Set IMU rate to 300 hz
+
+QGC set SR0_RAW_SENS to 300. QGC does not show valid value, but parameter is really changed
