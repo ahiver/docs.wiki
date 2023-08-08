@@ -100,6 +100,7 @@ It includes:
 
 
 `cd scripts`
+
 add `source <path to robot.env.bash>` to ~/.bashrc
 
 # Enable link to FCU through GPIO
