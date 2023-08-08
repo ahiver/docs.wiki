@@ -141,4 +141,4 @@ Use uart4
 
 # Set IMU stream reate to 300 HZ
 
-`rosrun mavros mavsys rate --stream-id 1 100`
+`rosrun mavros mavsys rate --stream-id 1 300`
