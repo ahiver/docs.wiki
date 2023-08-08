@@ -97,6 +97,11 @@ It includes:
 - mavproxy
 - services to start evertything on load
 
+
+
+`cd scripts`
+add `source <path to robot.env.bash>` to ~/.bashrc
+
 # Enable link to FCU through GPIO
 
 FC.R3 <->  PIN 08: GPIO14(TXD0, UART) yellow
@@ -142,3 +147,4 @@ Use uart4
 # Set IMU stream reate to 300 HZ
 
 `rosrun mavros mavsys rate --stream-id 1 300`
+
