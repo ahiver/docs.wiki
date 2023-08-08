@@ -138,3 +138,7 @@ Use uart4
 
 
 ![Screenshot 2023-08-06 10:55:05](https://github.com/ahiver/docs/assets/132704936/0fa213ba-47bd-4be9-a19e-b8a9a379d517)
+
+# Set IMU stream reate to 300 HZ
+
+`rosrun mavros mavsys rate --stream-id 1 100`
