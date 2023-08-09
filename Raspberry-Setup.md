@@ -149,3 +149,8 @@ Use uart4
 
 `rosrun mavros mavsys rate --stream-id 1 300`
 
+# Enable camera device overlay
+
+sudo nano /boot/firmware/config.txt
+
+dtoverlay=
