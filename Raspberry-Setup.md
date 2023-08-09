@@ -153,4 +153,4 @@ Use uart4
 
 sudo nano /boot/firmware/config.txt
 
-dtoverlay=
+dtoverlay=ov7251
