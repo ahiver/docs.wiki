@@ -1,3 +1,10 @@
+# Hardware
+
+- Arducam OV7251
+- Raspberry Compute Module 4
+- Raspberry CM Carrier Nano A
+- 32 Gb SD card
+
 Use Raspberry Pi Imager to prepare bootable sd card with Ubuntu
 
 Ubuntu 20.04.5 LTS (64-bit)
