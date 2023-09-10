@@ -5,18 +5,20 @@
 - Raspberry CM Carrier Nano A
 - 32 Gb SD card
 
+# Setup
+
 Use Raspberry Pi Imager to prepare bootable sd card with Ubuntu
 
 Ubuntu 20.04.5 LTS (64-bit)
 
-# Switch off unattended updates
+## Switch off unattended updates
 
 ```
 sudo systemctl stop unattended-upgrades
 sudo apt-get purge unattended-upgrades
 ```
 
-# Update/Upgrade packages
+## Update/Upgrade packages
 
 ```
 sudo apt update
@@ -25,7 +27,7 @@ sudo apt autoremove
 sudo reboot
 ```
 
-# System Utils
+## System Utils
 ```
 sudo apt install iwconfig
 sudo apt install ip
@@ -33,7 +35,7 @@ sudo apt install ifconfig
 sudo apt-get install htop
 ```
 
-# Configure eth0 and wifi access point
+## Configure eth0 and wifi access point
 
 Enable eth0
 
@@ -80,7 +82,7 @@ Apply netplan configuration
 
 `sudo netplan apply`
 
-# Install our project dependencies
+## Install our project dependencies
 ```
 cd ~
 mkdir bees
@@ -110,7 +112,7 @@ It includes:
 
 add `source <path to robot.env.bash>` to ~/.bashrc
 
-# Enable link to FCU through GPIO
+## Enable link to FCU through GPIO
 
 FC.R3 <->  PIN 08: GPIO14(TXD0, UART) yellow
 
@@ -125,9 +127,9 @@ SERIAL3_BAUD = 921
 
 sudo nano /boot/firmware/config.txt
 
-# enable gpio uart
+## enable gpio uart
 enable_uart=1
-# disable bluetooth, it conflicts with uart on raspberry
+## disable bluetooth, it conflicts with uart on raspberry
 dtoverlay=pi3-disable-bt
 
 Disable onboard Bluetooth devices.
@@ -152,11 +154,11 @@ Use uart4
 
 ![Screenshot 2023-08-06 10:55:05](https://github.com/ahiver/docs/assets/132704936/0fa213ba-47bd-4be9-a19e-b8a9a379d517)
 
-# Set IMU stream reate to 300 HZ
+## Set IMU stream reate to 300 HZ
 
 `rosrun mavros mavsys rate --stream-id 1 300`
 
-# Enable camera device overlay
+## Enable camera device overlay
 
 sudo nano /boot/firmware/config.txt
 
