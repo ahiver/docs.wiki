@@ -15,6 +15,7 @@ Ubuntu 20.04.5 LTS (64-bit)
 
 ```
 sudo systemctl stop unattended-upgrades
+sudo systemctl disable unattended-upgrades
 sudo apt-get purge unattended-upgrades
 ```
 
