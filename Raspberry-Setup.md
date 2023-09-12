@@ -36,6 +36,37 @@ sudo apt install ifconfig
 sudo apt-get install htop
 ```
 
+## Install our project dependencies
+```
+cd ~
+mkdir bees
+cd bees
+git clone https://github.com/ahiver/scripts.git
+```
+
+```
+cd scripts
+yes | ./robot_install_ubuntu.bash
+```
+select ROS install type:
+
+   3. ROS-Base: (Bare Bones) ROS packaging, build, and communication libraries. No GUI tools.
+    
+It includes:
+- ROS
+- Mavros
+- Open VINS
+- ov7251 camera support
+- mavproxy
+- utils: ifconfig, iwconfig, ip, inxi, uvcdynctrl
+- services to start evertything on load
+
+
+
+`cd scripts`
+
+add `source <path to robot.env.bash>` to ~/.bashrc
+
 ## Configure eth0 and wifi access point
 
 Enable eth0
@@ -83,35 +114,6 @@ Apply netplan configuration
 
 `sudo netplan apply`
 
-## Install our project dependencies
-```
-cd ~
-mkdir bees
-cd bees
-git clone https://github.com/ahiver/scripts.git
-```
-
-```
-cd scripts
-yes | ./robot_install_ubuntu.bash
-```
-select ROS install type:
-
-   3. ROS-Base: (Bare Bones) ROS packaging, build, and communication libraries. No GUI tools.
-    
-It includes:
-- ROS
-- Mavros
-- Open VINS
-- ov7251 camera support
-- mavproxy
-- services to start evertything on load
-
-
-
-`cd scripts`
-
-add `source <path to robot.env.bash>` to ~/.bashrc
 
 ## Enable link to FCU through GPIO
 
