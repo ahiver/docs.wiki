@@ -28,15 +28,7 @@ sudo apt autoremove
 sudo reboot
 ```
 
-## System Utils
-```
-sudo apt install iwconfig
-sudo apt install ip
-sudo apt install ifconfig
-sudo apt-get install htop
-```
-
-## Install our project dependencies
+## Install project dependencies and some utils using scripts
 ```
 cd ~
 mkdir bees
@@ -48,12 +40,9 @@ git clone https://github.com/ahiver/scripts.git
 cd scripts
 yes | ./robot_install_ubuntu.bash
 ```
-select ROS install type:
 
-   3. ROS-Base: (Bare Bones) ROS packaging, build, and communication libraries. No GUI tools.
-    
 It includes:
-- ROS
+- ROS noetic core
 - Mavros
 - Open VINS
 - ov7251 camera support
