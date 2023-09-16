@@ -120,17 +120,17 @@ SERIAL3_BAUD = 921
 sudo nano /boot/firmware/config.txt
 
 ## enable gpio uart
-enable_uart=1
+
+`enable_uart=1`
+
 ## disable bluetooth, it conflicts with uart on raspberry
-dtoverlay=pi3-disable-bt
+
+`dtoverlay=pi3-disable-bt`
 
 Disable onboard Bluetooth devices.
 
 $ echo "dtoverlay=disable-bt" | sudo tee -a /boot/config.txt
 
-Disable systemd service that initializes Bluetooth Modems connected by UART.
-
-$ sudo systemctl disable hciuart
 Reboot Raspberry Pi device.
 
 $ sudo reboot
