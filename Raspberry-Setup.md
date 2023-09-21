@@ -106,9 +106,9 @@ Apply netplan configuration
 
 ## Enable link to FCU through GPIO
 
-FC.R3 <->  PIN 08: GPIO14(TXD0, UART) yellow
+FC.R3 <->  PIN 08: GPIO14(TXD0, UART) PIN 24 GPIO8  yellow
 
-FC.T3 <-> PIN 10: GPIO15 (RXD0, UART) green
+FC.T3 <-> PIN 10: GPIO15 (RXD0, UART) PIN 21 GPIO9 green
 
 G <-> PIN 14 black
 
