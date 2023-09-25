@@ -155,3 +155,10 @@ Use uart4
 sudo nano /boot/firmware/config.txt
 
 dtoverlay=ov7251
+
+### in case of compute module and Waveshare nano board
+
+- setup video core i2c bus
+    TODO
+- replace ov7251 overlay 
+    TODO
