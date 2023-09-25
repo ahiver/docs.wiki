@@ -165,3 +165,7 @@ dtoverlay=ov7251
 - edit /boot/firmware/usercfg.txt
 
 dtoverlay=ov7251,cam0
+
+### setup external compute module wifi antenna (if used)
+
+dtparam=ant2
