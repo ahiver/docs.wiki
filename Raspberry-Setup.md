@@ -69,7 +69,7 @@ Ask for ip from server using dhcp
 Update netplan configuration (wlan0 - builtin, wlan1 - external wifi module)
 
 ```
-sudo apt-get install NewtorkManager
+sudo apt-get install network-manager
 cd /etc/netplan`
 sudo nano 50-cloud-init.yaml`
 ```
