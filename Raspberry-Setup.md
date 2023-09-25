@@ -125,21 +125,16 @@ sudo nano /boot/firmware/config.txt
 
 ## disable bluetooth, it conflicts with uart on raspberry
 
-`dtoverlay=pi3-disable-bt`
-
-Disable onboard Bluetooth devices.
-
-$ echo "dtoverlay=disable-bt" | sudo tee -a /boot/config.txt
+`dtoverlay=disable-bt`
 
 Reboot Raspberry Pi device.
 
-$ sudo reboot
+`sudo reboot`
 Ensure that Bluetooth devices are not available.
 
-$ hcitool dev
+`hcitool dev`
 
-
-dtoverlay=uart4
+`dtoverlay=uart4`
 
 Use uart4
 
@@ -151,21 +146,33 @@ Use uart4
 `rosrun mavros mavsys rate --stream-id 1 300`
 
 ## Enable camera device overlay
-
+```
 sudo nano /boot/firmware/config.txt
 
 dtoverlay=ov7251
-
+```
 ### in case of compute module and Waveshare nano board
 
 - setup video core i2c bus
-    TODO
+```
+sudo apt-get install p7zip-full -y
+wget https://files.waveshare.com/upload/4/41/CM4_dt_blob.7z
+7z x CM4_dt_blob.7z -O./CM4_dt_blob
+sudo chmod 777 -R CM4_dt_blob
+cd CM4_dt_blob/
+sudo dtc -I dts -O dtb -o /boot/firmware/dt-blob.bin dt-blob-disp1-double_cam.dts
+```
+
 - replace ov7251 overlay 
-    TODO
+```
+sudo wget https://gist.githubusercontent.com/okalachev/b75e22a82e2bcca82b451967be9f8c06/raw/d76ed8fb6943cc44fc93d92e2e819e73456bd351/ov7251cam0-overlay.dts
+sudo dtc -I dts -O dtb -o /boot/firmware/overlays/ov7251.dtbo ov7251cam0-overlay.dts
+```
 - edit /boot/firmware/usercfg.txt
-
+```
 dtoverlay=ov7251,cam0
-
+```
 ### setup external compute module wifi antenna (if used)
-
+```
 dtparam=ant2
+```
