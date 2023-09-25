@@ -162,3 +162,6 @@ dtoverlay=ov7251
     TODO
 - replace ov7251 overlay 
     TODO
+- edit /boot/firmware/usercfg.txt
+
+dtoverlay=ov7251,cam0
