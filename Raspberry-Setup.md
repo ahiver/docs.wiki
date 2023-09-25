@@ -19,7 +19,7 @@ sudo systemctl disable unattended-upgrades
 sudo apt-get purge unattended-upgrades
 ```
 
-## Update/Upgrade packages, not needed?
+## Update/Upgrade packages
 
 ```
 sudo apt update
