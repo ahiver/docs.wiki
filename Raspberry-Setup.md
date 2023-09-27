@@ -68,7 +68,7 @@ Ask for ip from server using dhcp
 
 `dhclient eth0 -v` 
 
-Update netplan configuration (wlan0 - builtin, wlan1 - external wifi module)
+Update netplan configuration (wlan0 - builtin, wlan0 - external wifi module)
 
 ```
 sudo apt-get install network-manager
