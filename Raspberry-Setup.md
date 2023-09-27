@@ -176,3 +176,9 @@ dtoverlay=ov7251,cam0
 ```
 dtparam=ant2
 ```
+
+## Update hosts
+
+`sudo nano /etc/hosts`
+
+`127.0.0.1 firefly`
