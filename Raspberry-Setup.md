@@ -50,6 +50,10 @@ It includes:
 - utils: ifconfig, iwconfig, ip, inxi, uvcdynctrl
 - services to start evertything on load
 
+For CM4 
+- copy precompiled vins_ws, ceres_ws, mavlink_router
+- install all necessary dependencies manually
+
 
 
 `cd scripts`
