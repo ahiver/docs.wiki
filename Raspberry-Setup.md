@@ -60,6 +60,8 @@ add `source <path to robot.env.bash>` to ~/.bashrc
 
 Enable eth0
 
+`sudo apt install net-tools`
+
 `sudo ifconfig eth0 up`
 
 Ask for ip from server using dhcp
