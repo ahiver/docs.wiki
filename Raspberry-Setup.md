@@ -81,8 +81,7 @@ network:
         renderer: NetworkManager
         wlan0:
             access-points:
-                bee:
-                    password: "wifionbee"
+                3irko:
                     mode: ap
             dhcp4: true
             addresses: [192.168.11.1/24]
@@ -91,7 +90,7 @@ network:
         renderer: networkd
         eth0:
             dhcp4: true
-            optional: true
+
 
 ```
 
