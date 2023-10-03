@@ -416,6 +416,8 @@ Test fly (hover) in AltHold or Loiter until the hover thrust value has been lear
 
 QGC set SR0_RAW_SENS to 300. QGC does not show valid value, but parameter is really changed
 
+* Mission Planner updates SR0_RAW_SENS value to default 2Hz on connection to ardupilot.
+
 # Visual Odemtry Setup
 
 Enable Visual Odometry through Mavlink
