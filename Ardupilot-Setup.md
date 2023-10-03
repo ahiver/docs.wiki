@@ -428,20 +428,28 @@ EK3_SRC_OPTIONS = 0
 
 Assign 3 position switch to EKF Source:
 
-[[RC8_OPTION](https://ardupilot.org/copter/docs/parameters.html#rc8-option)](https://ardupilot.org/copter/docs/parameters.html#rc8-option) = 90 (EKF Pos Source)
+RC8_OPTION = 90 (EKF Pos Source)
 
 Set first EKF source to GPS:
 
-[[EK3_SRC1_POSXY](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-posxy)](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-posxy) = 3 (Primary horizontal position from GPS)
-[[EK3_SRC1_VELXY](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-velxy)](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-velxy) = 3 (Primary horizontal velocity from GPS)
-[[EK3_SRC1_POSZ](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-posz)](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-posz) = 1 (Primary vertical position from barometer)
-[[EK3_SRC1_VELZ](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-velz)](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-velz) = 3 (Primary vertical velocity from GPS)
-[[EK3_SRC1_YAW](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-yaw)](https://ardupilot.org/copter/docs/parameters.html#ek3-src1-yaw) = 1 (Primary yaw/heading from compass)
+EK3_SRC1_POSXY = 3 (Primary horizontal position from GPS)
+
+EK3_SRC1_VELXY = 3 (Primary horizontal velocity from GPS)
+
+EK3_SRC1_POSZ = 1 (Primary vertical position from barometer)
+
+EK3_SRC1_VELZ = 3 (Primary vertical velocity from GPS)
+
+EK3_SRC1_YAW = 1 (Primary yaw/heading from compass)
 
 Set second EKF source to External Navigation:
 
-[[EK3_SRC2_POSXY](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-posxy)](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-posxy) = 6 (Secondary horizontal position from External Nav)
-[[EK3_SRC2_VELXY](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-velxy)](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-velxy) = 6 (Secondary horizontal velocity from External Nav)
-[[EK3_SRC2_POSZ](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-posz)](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-posz) = 1 (Secondary vertical position from barometer)
-[[EK3_SRC2_VELZ](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-velz)](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-velz) = 6 (Secondary vertical velocity from External Nav)
-[[EK3_SRC2_YAW](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-yaw)](https://ardupilot.org/copter/docs/parameters.html#ek3-src2-yaw) = 6 (Secondary yaw/heading from External Nav)
+EK3_SRC2_POSXY = 6 (Secondary horizontal position from External Nav)
+
+EK3_SRC2_VELXY = 6 (Secondary horizontal velocity from External Nav)
+
+EK3_SRC2_POSZ = 1 (Secondary vertical position from barometer)
+
+EK3_SRC2_VELZ = 6 (Secondary vertical velocity from External Nav)
+
+EK3_SRC2_YAW = 6 (Secondary yaw/heading from External Nav)
