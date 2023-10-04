@@ -455,3 +455,30 @@ EK3_SRC2_POSZ = 1 (Secondary vertical position from barometer)
 EK3_SRC2_VELZ = 6 (Secondary vertical velocity from External Nav)
 
 EK3_SRC2_YAW = 6 (Secondary yaw/heading from External Nav)
+
+#VTX + SmartAudio
+https://www.youtube.com/watch?v=eFqASNHHWD0
+
+VTX: Foxeer Extreme Reaper
+https://download.foxeer.com/Foxeer_Reaper_Extreme_VTX_Manual.pdf
+
+Solded to T1 on F405V3
+
+T1 corresponds to SERIAL1
+
+SERIAL1_BAUD = 4800
+
+SERIAL1_OPTIONS = 4 (Half Duplex)
+
+SERIAL_PROTOCOL = 37 (SmartAudio)
+
+VTX_ENABLED = Enable
+
+
+![vtx](https://github.com/ahiver/docs/assets/132704936/415f3ce7-d12f-426a-a196-9dcce818d2d6)
+
+![vtx2](https://github.com/ahiver/docs/assets/132704936/0dd6b296-42b6-4069-be4f-d8a4bde00510)
+
+
+
+
