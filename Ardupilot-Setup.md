@@ -77,6 +77,9 @@ Enable DShot600 ESC protocol
 
 MOT_PWM_TYPE 6
 
+SERVO_DSHOT_ESC 2
+
+
 Use Setup -> Mandatory Hardware -> Servo Output to adjust mapping to correspond to the selected frame
 
 SpeedyBee f403 motors layout on ESC:
